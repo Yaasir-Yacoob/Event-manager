@@ -1,0 +1,79 @@
+
+.edit-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 60px;
+    background-color: #f4f7f6; 
+}
+
+
+.edit-card {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+    background: white;
+    padding: 15px; 
+    border: none !important; 
+}
+
+
+mat-card-header {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+mat-card-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #3f51b5; 
+    text-align: center;
+    width: 100%;
+}
+
+.full-width {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+p {
+    margin: 0;
+}
+
+
+.button-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 0 !important;
+}
+
+
+button[mat-raised-button] {
+    padding: 0 30px;
+    height: 48px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 8px;
+    background-color: #3f51b5 !important;
+    color: white !important;
+}
+
+
+button[mat-button] {
+    height: 48px;
+    padding: 0 20px;
+    color: #f44336; 
+}
+
+
+button[mat-raised-button]:not([disabled]):hover {
+    background-color: #303f9f !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}

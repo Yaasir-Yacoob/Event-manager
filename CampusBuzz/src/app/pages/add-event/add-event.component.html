@@ -1,0 +1,36 @@
+<div class="edit-container">
+    <mat-card appearance="outlined" class="add-card">
+        <mat-card-header>
+        <mat-card-title>Add Event Details</mat-card-title>
+        </mat-card-header>
+
+        <mat-card-content>
+            <form (ngSubmit)="Submit()" #eventForm="ngForm">
+
+               <p> <mat-form-field appearance="fill" class="full-width">
+                    <mat-label>Event Title</mat-label>
+                    <input matInput [(ngModel)]="Event.eventTitle" name="eventTitle" required>
+                </mat-form-field></p>
+
+                 <p> <mat-form-field appearance="fill" class="full-width">
+                    <mat-label>Event Location</mat-label>
+                    <input matInput [(ngModel)]="Event.eventLocation" name="eventLocation" required>
+                </mat-form-field></p>
+
+                  <mat-form-field appearance="fill" class="full-width">
+                    <mat-label>Event Price</mat-label>
+                    <input matInput [(ngModel)]="Event.eventPrice" name="eventPrice" required>
+                </mat-form-field>
+               <mat-card-actions class="button-row">
+          <button mat-raised-button color="primary" type="submit" [disabled]="!eventForm.valid">
+            Save Changes
+          </button>
+          
+          <button mat-button type="button" routerLink="/event-listing">
+            Cancel
+          </button>
+        </mat-card-actions>
+            </form>
+        </mat-card-content>
+    </mat-card>
+</div>

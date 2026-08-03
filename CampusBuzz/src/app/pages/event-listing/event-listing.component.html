@@ -1,0 +1,22 @@
+
+
+<div class="event-list-container">
+    <div *ngFor="let event of events" class="event-card-wrapper">
+        <p>
+        <mat-card class="event-card" appearance="outlined">
+            <mat-card-header>
+                <mat-card-title>{{event.eventTitle}}</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <p>Location: {{event.eventLocation}}</p>
+                <p>Price: {{event.eventPrice |currency}}</p>
+            </mat-card-content>
+            <mat-card-actions>
+                <button mat-raised-button color="primary"  [routerLink]="['/edit-event',event.id]">Edit</button>
+                <button mat-raised-button color="warn" (click)="deleteEvent(event.id)">Delete</button>
+            </mat-card-actions>
+        </mat-card>
+        <br/>
+    </div>
+</div>
+
